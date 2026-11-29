@@ -1,23 +1,24 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace ZleceniaConsoleApp
+﻿namespace ZleceniaDrukuConsoleApp
 {
-    internal class DrukPlakatu : ZlecenieDruku
+    class DrukPlakatu : ZlecenieDruku
     {
-        protected DrukPlakatu(string number, int liczbaSztuk)
-           : base(number, liczbaSztuk)
+        public DrukPlakatu(string numer, int liczbaSztuk, decimal cenaZaSztuke)
+            : base(numer, liczbaSztuk, cenaZaSztuke)
         {
+        }
 
-        }
-        public override decimal Obliczkoszt()
+        public override decimal ObliczKoszt()
         {
-            return LiczbaSztuk * CenaZaSztuke +12;
+            return base.ObliczKoszt() + 12;
         }
+
         public override int ObliczCzasRealizacji()
         {
-            return 5 + LiczbaSztuk * 3;
+            return 5 + (LiczbaSztuk * 3);
         }
     }
 }
+
+
+
+

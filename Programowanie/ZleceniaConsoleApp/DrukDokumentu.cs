@@ -1,19 +1,18 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
 
-namespace ZleceniaConsoleApp
+namespace ZleceniaDrukuConsoleApp
 {
-    internal class DrukDokumentu : ZlecenieDruku
+    class DrukDokumentu : ZlecenieDruku
     {
-        protected DrukDokumentu(string number, int liczbaSztuk)
-            :base(number, liczbaSztuk)
+        public DrukDokumentu(string numer, int liczbaSztuk, decimal cenaZaSztuke)
+            : base(numer, liczbaSztuk, cenaZaSztuke)
         {
-            
         }
+
         public override int ObliczCzasRealizacji()
         {
             return (int)Math.Ceiling(LiczbaSztuk / 20.0);
         }
     }
 }
+

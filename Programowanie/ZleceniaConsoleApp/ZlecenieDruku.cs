@@ -1,43 +1,24 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Diagnostics;
-using System.Text;
-using System.Xml.Linq;
-
-namespace ZleceniaConsoleApp
+﻿namespace ZleceniaDrukuConsoleApp
 {
-    internal abstract class ZlecenieDruku
+    abstract class ZlecenieDruku
     {
-        public required string Numer {  get; set; }
-        public int LiczbaSztuk {  get; set; }
-        private decimal cenaZaSztuke = 12;
-        public decimal CenaZaSztuke { 
-            get 
-            {
-                return cenaZaSztuke;
-            }
-            set
-            {
-                cenaZaSztuke = value;
-            }
-        }
-        protected ZlecenieDruku(string number , int liczbaSztuk)
+        public string Numer;
+        public int LiczbaSztuk;
+        public decimal CenaZaSztuke;
+
+        public ZlecenieDruku(string numer, int liczbaSztuk, decimal cenaZaSztuke)
         {
-            Numer = number;
+            Numer = numer;
             LiczbaSztuk = liczbaSztuk;
-        
+            CenaZaSztuke = cenaZaSztuke;
         }
-        public virtual decimal Obliczkoszt()
+
+        public virtual decimal ObliczKoszt()
         {
             return LiczbaSztuk * CenaZaSztuke;
         }
+
         public abstract int ObliczCzasRealizacji();
-
-        public void Podsumowanie()
-        {
-            Console.WriteLine($"Numer zlecenia: {Numer}:");
-            Console.WriteLine($"Cena plakatu: {CenaZaSztuke}");
-        }
-
     }
 }
+
