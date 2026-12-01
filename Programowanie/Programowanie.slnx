@@ -20,11 +20,15 @@
   <Folder Name="/C#/05.PrinterTaskConsoleApp/">
     <Project Path="PrinterTaskConsoleApp/PrinterTaskConsoleApp.csproj" Id="3d4b4193-cb1b-4549-8415-92909302dab6" />
   </Folder>
-  <Folder Name="/C#/06.PolymorphismConsoleApp/" Id="d12af435-0192-1aa5-d3db-7c5da9a0327b">
+  <Folder Name="/C#/06.PolymorphismConsoleApp/">
     <Project Path="PolymorphismConsoleApp/PolymorphismConsoleApp.csproj" Id="fac787b5-e229-49ed-a354-d1406651e514" />
   </Folder>
-  <Folder Name="/C#/07.ZleceniaConsoleApp/" Id="56487b28-55e3-6b7e-8132-0cb60664a37d">
-    <Project Path="ZleceniaConsoleApp/ZleceniaConsoleApp.csproj" Id="cbec759f-240f-44e5-8b3a-4f177bab5f3f" />
+  <Folder Name="/C#/07.ZleceniaConsoleApp/" Id="56487b28-55e3-6b7e-8132-0cb60664a37d" />
+  <Folder Name="/C#/07.ZleceniaConsoleApp/Solution Items/">
+    <Project Path="ZlecenieDrukuCosnoelApp/ZleceniaDrukuCosnoelApp.csproj" Id="b8454661-9707-482f-9556-e9d7bb9c8443" />
+  </Folder>
+  <Folder Name="/C#/08.PliotConsoleApp/">
+    <Project Path="PilotConsoleApp/PilotConsoleApp.csproj" Id="3a480dc2-0b6d-44b3-93d8-ad37b61689e8" />
   </Folder>
   <Folder Name="/C++/" />
   <Folder Name="/C++/Strukturalne/" />
