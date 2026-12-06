@@ -2,21 +2,26 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace PilotConsoleApp
+class Lampa : Urzadzenie
 {
-    internal class Lampa : Urzadzenie
-    {
-        public int brightness = 25;
+    public int Jasnosc = 25;
 
-        public override void ZwiekszUstawienie()
+    public override void ZwiekszUstawienie()
+    {
+        if (CzyWlaczone == true)
         {
-            if(power == true)
+            if (Jasnosc < 100)
             {
-                if (brightness < 100) {
-                    brightness = brightness + 25;
-                }
+                Jasnosc = Jasnosc + 25;
             }
+
+            Console.WriteLine("Jasność lampy: " + Jasnosc + "%");
+        }
+        else
+        {
+            Console.WriteLine("Lampa jest wyłączona.");
         }
     }
 }
+
 

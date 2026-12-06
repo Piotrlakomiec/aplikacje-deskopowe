@@ -2,20 +2,21 @@
 using System.Collections.Generic;
 using System.Text;
 using static System.Runtime.InteropServices.JavaScript.JSType;
-
-namespace PilotConsoleApp
+abstract class Urzadzenie
 {
-    internal abstract class Urzadzenie
+    public bool CzyWlaczone = false;
+
+    public void Wlacz()
     {
-        public bool power = false;
-        public void Wlacz()
-        {
-            power = true;
-        }
-        public void Wylacz()
-        {
-            power = false;
-        }
-        public abstract void ZwiekszUstawienie();
+        CzyWlaczone = true;
+        Console.WriteLine("Urządzenie włączone.");
     }
+
+    public void Wylacz()
+    {
+        CzyWlaczone = false;
+        Console.WriteLine("Urządzenie wyłączone.");
+    }
+
+    public abstract void ZwiekszUstawienie();
 }

@@ -4,18 +4,24 @@ using System.Text;
 
 namespace PilotConsoleApp
 {
-    internal class Wentylator : Urzadzenie
+    class Wentylator : Urzadzenie
     {
-        public int gear = 1;
+        public int Bieg = 1;
 
         public override void ZwiekszUstawienie()
         {
-            if (power == true)
+            if (CzyWlaczone == true)
             {
-                if (gear < 4)
+                if (Bieg < 3)
                 {
-                    gear = gear + 1;
+                    Bieg = Bieg + 1;
                 }
+
+                Console.WriteLine("Bieg wentylatora: " + Bieg);
+            }
+            else
+            {
+                Console.WriteLine("Wentylator jest wyłączony.");
             }
         }
     }

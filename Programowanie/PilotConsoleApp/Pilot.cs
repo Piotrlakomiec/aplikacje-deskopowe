@@ -4,27 +4,31 @@ using System.Text;
 
 namespace PilotConsoleApp
 {
-    internal class Pilot
+    class Pilot
     {
         private Urzadzenie urzadzenie;
 
-        public Pilot(Urzadzenie urzadz)
+        public Pilot(Urzadzenie urzadzenie)
         {
-            urzadzenie = urzadz;
+            this.urzadzenie = urzadzenie;
         }
-        public void WybierzUrzadzenie(Urzadzenie urzadz)
+
+        public void WybierzUrzadzenie(Urzadzenie urzadzenie)
         {
-            urzadzenie = urzadz;
+            this.urzadzenie = urzadzenie;
         }
+
         public void Wlacz()
         {
             urzadzenie.Wlacz();
         }
+
         public void Wylacz()
         {
             urzadzenie.Wylacz();
         }
-        public void ZwiekszUstawienie()
+
+        public void Zwieksz()
         {
             urzadzenie.ZwiekszUstawienie();
         }
