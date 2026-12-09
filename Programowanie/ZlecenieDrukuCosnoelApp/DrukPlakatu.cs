@@ -1,4 +1,6 @@
-﻿namespace ZleceniaDrukuConsoleApp
+﻿using System;
+
+namespace ZleceniaDrukuConsoleApp
 {
     class DrukPlakatu : ZlecenieDruku
     {

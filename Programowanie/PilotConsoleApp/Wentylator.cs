@@ -21,7 +21,7 @@ namespace PilotConsoleApp
             }
             else
             {
-                Console.WriteLine("Wentylator jest wyłączony.");
+                Console.WriteLine("Wentylator jest wylaczony.");
             }
         }
     }

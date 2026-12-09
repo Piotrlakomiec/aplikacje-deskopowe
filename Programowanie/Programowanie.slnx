@@ -30,10 +30,10 @@
   <Folder Name="/C#/08.PliotConsoleApp/">
     <Project Path="PilotConsoleApp/PilotConsoleApp.csproj" Id="3a480dc2-0b6d-44b3-93d8-ad37b61689e8" />
   </Folder>
-  <Folder Name="/C#/09.ErrorsConsoleApp/">
+  <Folder Name="/C#/09.ErrorsConsoleApp/" Id="e7934427-8abd-4bcd-8522-91c561cee6bc">
     <Project Path="ErrorsConsoleApp/ErrorsConsoleApp.csproj" Id="d4c99fb7-cf8b-4535-b751-a83acd1cd421" />
   </Folder>
-  <Folder Name="/C#/10.Zadania/">
+  <Folder Name="/C#/10.Zadania/" Id="dd24ca1f-72a6-d899-567d-3730a1a8dd34">
     <Project Path="ExamTaskoConsoleApp/ExamTaskConsoleApp.csproj" Id="5f0a7f69-f732-46e8-9b43-b208e80a4f97" />
   </Folder>
   <Folder Name="/C++/" />

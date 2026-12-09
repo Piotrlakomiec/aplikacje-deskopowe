@@ -9,13 +9,13 @@ abstract class Urzadzenie
     public void Wlacz()
     {
         CzyWlaczone = true;
-        Console.WriteLine("Urządzenie włączone.");
+        Console.WriteLine("Urzadzenie wlaczone.");
     }
 
     public void Wylacz()
     {
         CzyWlaczone = false;
-        Console.WriteLine("Urządzenie wyłączone.");
+        Console.WriteLine("Urzadzenie wylaczone.");
     }
 
     public abstract void ZwiekszUstawienie();

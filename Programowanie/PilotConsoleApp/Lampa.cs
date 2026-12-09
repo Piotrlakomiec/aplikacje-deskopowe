@@ -15,11 +15,11 @@ class Lampa : Urzadzenie
                 Jasnosc = Jasnosc + 25;
             }
 
-            Console.WriteLine("Jasność lampy: " + Jasnosc + "%");
+            Console.WriteLine("Jasnosc lampy: " + Jasnosc + "%");
         }
         else
         {
-            Console.WriteLine("Lampa jest wyłączona.");
+            Console.WriteLine("Lampa jest wylaczona.");
         }
     }
 }
