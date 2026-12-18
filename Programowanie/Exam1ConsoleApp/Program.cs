@@ -13,8 +13,8 @@
         Osoba osoba2 = new Osoba(id, imie);
         Osoba osoba3 = new Osoba(osoba2);
 
-        osoba1.Przywitaj("Jan");
-        osoba2.Przywitaj("Jan");
-        osoba3.Przywitaj("Jan");
+        osoba1.Powitanie("Jan");
+        osoba2.Powitanie("Jan");
+        osoba3.Powitanie("Jan");
 
         Console.WriteLine("Liczba zarejestrowanych osób: " + Osoba.instance);
